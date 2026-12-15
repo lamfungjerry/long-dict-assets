@@ -5,7 +5,8 @@
     "createdAt": "2026-12-15T11:44:04.675Z",
     "chunkCount": 72,
     "availableVoices": [
-      "en-US-Chirp3-HD-Fenrir"
+      "en-US-Chirp3-HD-Fenrir",
+      "en-US-Chirp3-HD-Aoede"
     ],
     "selectedVoice": "en-US-Chirp3-HD-Fenrir"
   },

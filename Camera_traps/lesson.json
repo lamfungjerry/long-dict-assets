@@ -1,8 +1,8 @@
 {
   "title": "Camera traps",
   "folderName": "Camera_traps",
-  "createdAt": "2026-12-15T04:12:13.633Z",
-  "chunkCount": 70,
+  "createdAt": "2026-12-15T11:42:30.740Z",
+  "chunkCount": 69,
   "chunks": [
     {
       "index": 0,
@@ -29,7 +29,7 @@
       "index": 3,
       "text": "in film and photography.",
       "spokenText": "in film and photography full stop",
-      "pauseSeconds": 4,
+      "pauseSeconds": 5,
       "isTitle": false
     },
     {
@@ -50,14 +50,14 @@
       "index": 6,
       "text": "sometimes use camera traps.",
       "spokenText": "sometimes use camera traps full stop",
-      "pauseSeconds": 4,
+      "pauseSeconds": 5,
       "isTitle": false
     },
     {
       "index": 7,
       "text": "When a photographer",
       "spokenText": "When a photographer",
-      "pauseSeconds": 3,
+      "pauseSeconds": 4,
       "isTitle": false
     },
     {
@@ -92,415 +92,402 @@
       "index": 12,
       "text": "or on the ground",
       "spokenText": "or on the ground",
-      "pauseSeconds": 3,
-      "isTitle": false
-    },
-    {
-      "index": 13,
-      "text": "so the animals",
-      "spokenText": "so the animals",
-      "pauseSeconds": 3,
-      "isTitle": false
-    },
-    {
-      "index": 14,
-      "text": "cannot see it.",
-      "spokenText": "cannot see it full stop",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 15,
+      "index": 13,
+      "text": "so the animals cannot see it.",
+      "spokenText": "so the animals cannot see it full stop",
+      "pauseSeconds": 5,
+      "isTitle": false
+    },
+    {
+      "index": 14,
       "text": "When an animal moves",
       "spokenText": "When an animal moves",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 16,
+      "index": 15,
       "text": "near the camera,",
       "spokenText": "near the camera comma",
-      "pauseSeconds": 3,
+      "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 17,
+      "index": 16,
       "text": "the camera is turned on",
       "spokenText": "the camera is turned on",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 18,
+      "index": 17,
       "text": "and it takes a photo",
       "spokenText": "and it takes a photo",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 19,
+      "index": 18,
       "text": "or a short film.",
       "spokenText": "or a short film full stop",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 20,
+      "index": 19,
       "text": "Sometimes the camera",
       "spokenText": "Sometimes the camera",
-      "pauseSeconds": 3,
+      "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 21,
+      "index": 20,
       "text": "is fixed onto an animal",
       "spokenText": "is fixed onto an animal",
       "pauseSeconds": 5,
       "isTitle": false
     },
     {
-      "index": 22,
+      "index": 21,
       "text": "so it can take a film",
       "spokenText": "so it can take a film",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 23,
+      "index": 22,
       "text": "as the animal moves.",
       "spokenText": "as the animal moves full stop",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 24,
+      "index": 23,
       "text": "The film then helps us",
       "spokenText": "The film then helps us",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 25,
+      "index": 24,
       "text": "to learn much more",
       "spokenText": "to learn much more",
-      "pauseSeconds": 3,
+      "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 26,
+      "index": 25,
       "text": "about the animal's life.",
       "spokenText": "about the animal's life full stop",
       "pauseSeconds": 5,
       "isTitle": false
     },
     {
-      "index": 27,
+      "index": 26,
       "text": "Photo engineers",
       "spokenText": "Photo engineers",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 28,
+      "index": 27,
       "text": "at National Geographic",
       "spokenText": "at National Geographic",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 29,
+      "index": 28,
       "text": "design camera traps",
       "spokenText": "design camera traps",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 30,
+      "index": 29,
       "text": "to help photographers",
       "spokenText": "to help photographers",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 31,
+      "index": 30,
       "text": "hide cameras,",
       "spokenText": "hide cameras comma",
-      "pauseSeconds": 3,
-      "isTitle": false
-    },
-    {
-      "index": 32,
-      "text": "for example",
-      "spokenText": "for example",
-      "pauseSeconds": 3,
-      "isTitle": false
-    },
-    {
-      "index": 33,
-      "text": "in birds' nests",
-      "spokenText": "in birds' nests",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 34,
+      "index": 31,
+      "text": "for example in birds' nests",
+      "spokenText": "for example in birds' nests",
+      "pauseSeconds": 5,
+      "isTitle": false
+    },
+    {
+      "index": 32,
       "text": "or on the ocean floor.",
       "spokenText": "or on the ocean floor full stop",
       "pauseSeconds": 5,
       "isTitle": false
     },
     {
-      "index": 35,
+      "index": 33,
       "text": "They've designed camera traps",
       "spokenText": "They've designed camera traps",
       "pauseSeconds": 5,
       "isTitle": false
     },
     {
-      "index": 36,
+      "index": 34,
       "text": "for National Geographic photographers",
       "spokenText": "for National Geographic photographers",
       "pauseSeconds": 5,
       "isTitle": false
     },
     {
-      "index": 37,
+      "index": 35,
       "text": "like Steve Winter,",
       "spokenText": "like Steve Winter comma",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 38,
+      "index": 36,
       "text": "who takes photos",
       "spokenText": "who takes photos",
       "pauseSeconds": 3,
       "isTitle": false
     },
     {
-      "index": 39,
+      "index": 37,
       "text": "of wild animals",
       "spokenText": "of wild animals",
       "pauseSeconds": 3,
       "isTitle": false
     },
     {
-      "index": 40,
+      "index": 38,
       "text": "such as tigers,",
       "spokenText": "such as tigers comma",
-      "pauseSeconds": 3,
+      "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 41,
+      "index": 39,
       "text": "leopards,",
       "spokenText": "leopards comma",
       "pauseSeconds": 3,
       "isTitle": false
     },
     {
-      "index": 42,
+      "index": 40,
       "text": "jaguars and bears.",
       "spokenText": "jaguars and bears full stop",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 43,
+      "index": 41,
       "text": "The camera traps",
       "spokenText": "The camera traps",
       "pauseSeconds": 3,
       "isTitle": false
     },
     {
-      "index": 44,
+      "index": 42,
       "text": "are set up",
       "spokenText": "are set up",
       "pauseSeconds": 3,
       "isTitle": false
     },
     {
-      "index": 45,
+      "index": 43,
       "text": "so that the animal",
       "spokenText": "so that the animal",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 46,
-      "text": "looks straight into the camera.",
-      "spokenText": "looks straight into the camera full stop",
-      "pauseSeconds": 5,
+      "index": 44,
+      "text": "looks straight into",
+      "spokenText": "looks straight into",
+      "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 47,
-      "text": "Steve thinks that",
-      "spokenText": "Steve thinks that",
+      "index": 45,
+      "text": "the camera.",
+      "spokenText": "the camera full stop",
       "pauseSeconds": 3,
       "isTitle": false
     },
     {
-      "index": 48,
+      "index": 46,
+      "text": "Steve thinks that",
+      "spokenText": "Steve thinks that",
+      "pauseSeconds": 4,
+      "isTitle": false
+    },
+    {
+      "index": 47,
       "text": "if people see good photos",
       "spokenText": "if people see good photos",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 49,
+      "index": 48,
       "text": "of wild animals,",
       "spokenText": "of wild animals comma",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 50,
+      "index": 49,
       "text": "they'll understand more",
       "spokenText": "they'll understand more",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 51,
+      "index": 50,
       "text": "about the animals",
       "spokenText": "about the animals",
-      "pauseSeconds": 3,
+      "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 52,
+      "index": 51,
       "text": "and want to protect them.",
       "spokenText": "and want to protect them full stop",
       "pauseSeconds": 5,
       "isTitle": false
     },
     {
-      "index": 53,
-      "text": "Photo engineers",
-      "spokenText": "Photo engineers",
+      "index": 52,
+      "text": "Photo engineers have to",
+      "spokenText": "Photo engineers have to",
       "pauseSeconds": 4,
+      "isTitle": false
+    },
+    {
+      "index": 53,
+      "text": "design cameras",
+      "spokenText": "design cameras",
+      "pauseSeconds": 3,
       "isTitle": false
     },
     {
       "index": 54,
-      "text": "have to design cameras",
-      "spokenText": "have to design cameras",
-      "pauseSeconds": 4,
-      "isTitle": false
-    },
-    {
-      "index": 55,
       "text": "that will not break",
       "spokenText": "that will not break",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 56,
+      "index": 55,
       "text": "when they're being used",
       "spokenText": "when they're being used",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 57,
+      "index": 56,
       "text": "in places like jungles",
       "spokenText": "in places like jungles",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 58,
+      "index": 57,
       "text": "or the ocean.",
       "spokenText": "or the ocean full stop",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 59,
-      "text": "Sometimes photographers use",
-      "spokenText": "Sometimes photographers use",
+      "index": 58,
+      "text": "Sometimes photographers",
+      "spokenText": "Sometimes photographers",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 60,
-      "text": "small remote-controlled cars",
-      "spokenText": "small remote-controlled cars",
+      "index": 59,
+      "text": "use small remote-controlled cars",
+      "spokenText": "use small remote-controlled cars",
       "pauseSeconds": 5,
       "isTitle": false
     },
     {
-      "index": 61,
+      "index": 60,
       "text": "to carry cameras.",
       "spokenText": "to carry cameras full stop",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 62,
+      "index": 61,
       "text": "Technology is improving",
       "spokenText": "Technology is improving",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 63,
+      "index": 62,
       "text": "all of the time",
       "spokenText": "all of the time",
-      "pauseSeconds": 3,
+      "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 64,
+      "index": 63,
       "text": "and helping photographers",
       "spokenText": "and helping photographers",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 65,
+      "index": 64,
       "text": "to take amazing photos.",
       "spokenText": "to take amazing photos full stop",
-      "pauseSeconds": 4,
+      "pauseSeconds": 5,
       "isTitle": false
     },
     {
-      "index": 66,
+      "index": 65,
       "text": "Thanks to the technology",
       "spokenText": "Thanks to the technology",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 67,
+      "index": 66,
       "text": "of camera traps,",
       "spokenText": "of camera traps comma",
       "pauseSeconds": 4,
       "isTitle": false
     },
     {
-      "index": 68,
+      "index": 67,
       "text": "we can all see the world",
       "spokenText": "we can all see the world",
-      "pauseSeconds": 4,
+      "pauseSeconds": 5,
       "isTitle": false
     },
     {
-      "index": 69,
+      "index": 68,
       "text": "in new and interesting ways.",
       "spokenText": "in new and interesting ways full stop",
       "pauseSeconds": 5,
       "isTitle": false
     }
   ],
-  "voices": {
-    "en-US-Chirp3-HD-Fenrir": {
-      "downloaded": true,
-      "count": 70,
-      "updatedAt": "2026-12-15T11:10:20.240Z"
-    }
-  },
-  "selectedVoice": "en-US-Chirp3-HD-Fenrir"
+  "voices": {},
+  "selectedVoice": ""
 }

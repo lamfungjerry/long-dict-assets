@@ -495,6 +495,12 @@
       "isTitle": false
     }
   ],
-  "voices": {},
-  "selectedVoice": ""
+  "voices": {
+    "en-US-Chirp3-HD-Fenrir": {
+      "downloaded": true,
+      "count": 70,
+      "updatedAt": "2026-12-15T11:10:20.240Z"
+    }
+  },
+  "selectedVoice": "en-US-Chirp3-HD-Fenrir"
 }

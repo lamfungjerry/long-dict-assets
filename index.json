@@ -4,8 +4,10 @@
     "folderName": "Camera_traps",
     "createdAt": "2026-12-15T04:12:13.633Z",
     "chunkCount": 70,
-    "availableVoices": [],
-    "selectedVoice": ""
+    "availableVoices": [
+      "en-US-Chirp3-HD-Fenrir"
+    ],
+    "selectedVoice": "en-US-Chirp3-HD-Fenrir"
   },
   {
     "title": "White-water kayaking",
